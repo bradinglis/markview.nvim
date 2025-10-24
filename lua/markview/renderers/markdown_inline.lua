@@ -1077,9 +1077,9 @@ end
 
 --- Renders inline markdown.
 ---@param buffer integer
----@param content table[]
-inline.render = function(buffer, content)
-  local custom = spec.get({ "renderers" }, { fallback = {} });
+---@param content markview.parsed.markdown_inline[]
+inline.render = function (buffer, content)
+	local custom = spec.get({ "renderers" }, { fallback = {} });
 
   for _, item in ipairs(content or {}) do
     local success, err;
